@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, JetBrains_Mono, Poppins } from "next/font/google";
 import type { ReactNode } from "react";
+// @ts-ignore -- Next.js handles global CSS imports; they have no TypeScript module declaration.
 import "./globals.css";
 import { SITE_URL } from "./site";
 

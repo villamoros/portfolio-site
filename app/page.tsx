@@ -70,6 +70,7 @@ export default function Home() {
           <a href="#works" data-i18n="nav.works">Projects</a>
           <a href="#materials" data-i18n="nav.materials">Stack</a>
           <a href="#provenance" data-i18n="nav.provenance">Experience</a>
+          <a href="https://journal.villamoros.tech/" target="_blank" rel="noopener noreferrer" data-i18n="nav.journal">Journal</a>
           <a href="#commission" className="nav-cta" data-i18n="nav.commission">Work with me</a>
         </nav>
         <div className="toggles">
@@ -93,6 +94,7 @@ export default function Home() {
         <a href="#materials" data-i18n="nav.materials">Stack</a>
         <a href="#provenance" data-i18n="nav.provenance">Experience</a>
         <a href="#side-projects" data-i18n="nav.side">Project index</a>
+        <a href="https://journal.villamoros.tech/" target="_blank" rel="noopener noreferrer" data-i18n="nav.journal">Journal</a>
         <a href="#commission" className="nav-cta" data-i18n="nav.commission">Work with me</a>
       </nav>
 

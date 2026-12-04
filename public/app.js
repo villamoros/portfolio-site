@@ -13,7 +13,7 @@
     "skip": "Ir a las obras",
     "menu.btn": "Menú", "nav.side": "Índice de proyectos",
     "nav.statement": "Sobre mí", "nav.works": "Proyectos", "nav.materials": "Stack",
-    "nav.provenance": "Experiencia", "nav.commission": "Trabaja conmigo",
+    "nav.provenance": "Experiencia", "nav.journal": "Journal", "nav.commission": "Trabaja conmigo",
     "room.entrance": "Entrada", "room.about": "Sobre mí", "room.projects": "Proyectos", "room.side": "Índice de proyectos",
     "room.stack": "Stack", "room.experience": "Experiencia", "room.work": "Trabaja conmigo",
     "hero.eyebrow": "Disponible ahora · Remoto desde Colombia (UTC−5)",
